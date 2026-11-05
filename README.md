@@ -26,9 +26,11 @@ two custom Android phones (Yandex.Phone and YotaPhone).
 ## Selected work
 
 - **Cyprus Step-by-Step.** My independent Kotlin Multiplatform + Compose Multiplatform
-  app: 18 guided procedures, 209 steps, 682 personalized checklist outcomes, in English, Russian
-  and Greek. Android is on [Google Play](https://play.google.com/store/apps/details?id=com.cyprussteps.app);
-  iOS is in App Store review. The app is closed-source; its public website is
+  app: 18 guided procedures, 218 steps, 707 personalized checklist outcomes,
+  in English, Russian and Greek.
+  Publicly released on [Google Play](https://play.google.com/store/apps/details?id=com.cyprussteps.app)
+  and the [App Store](https://apps.apple.com/us/app/cyprus-step-by-step/id6818281986).
+  The app is closed-source; its public companion repository is
   [here](https://github.com/Biggemott/cyprus-step-by-step).
 - **Interactive Standard / TapYou, Android Team Lead.** Real-time social and video
   product. Built native video import, splitting and export, moved media processing from FFmpeg
