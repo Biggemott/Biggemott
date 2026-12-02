@@ -45,9 +45,13 @@ two custom Android phones (Yandex.Phone and YotaPhone).
 
 ## About this profile
 
-Most of my production code lives in private company repositories. Pinned here are a recent
-Android take-home in Kotlin ([android-image-loader-assignment](https://github.com/Biggemott/android-image-loader-assignment))
-and public companion projects for Cyprus Step-by-Step.
+Most of my production code lives in private company repositories.
+My public Android projects include:
+
+- [Chat Demo](https://github.com/Biggemott/android-chat-demo) — native Android chat with Kotlin, Jetpack Compose, Coroutines, Flow, Room and Hilt, featuring offline persistence, RTL, accessibility, automated tests and CI.
+- [Image Loader](https://github.com/Biggemott/android-image-loader-assignment) — Android image-loading assignment in Kotlin.
+
+Public companion projects for Cyprus Step-by-Step are also available.
 
 I use Claude Code and Codex every day as a controlled workflow: tasks are scoped, builds and
 tests run, and I review the diffs and architecture myself.
